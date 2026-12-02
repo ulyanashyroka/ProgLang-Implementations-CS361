@@ -185,4 +185,9 @@ fun fact(0) = 1
   |fact(n) = n*(fact(n-1));
 fact(5);
 
+fun apply(f,L) =
+    if L = [] then []
+    else f(hd(L))::apply(f,tl(L));
 
+fun square(x) = (x:int)*x;
+apply(square,[2,3,4]);  (* [4,9,16] *)
