@@ -14,7 +14,7 @@ Exploration of functional programming through:
 - Pattern matching and higher-order functions
 - Currying and partial application
 - Recursive datatypes and type constructors
-- Binary search trees and tree traversal algorithms
+- Binary search tree lookup and traversal algorithms
 - Arithmetic expression trees
 - Exception handling
 
@@ -27,7 +27,7 @@ Exploration of functional programming through:
 
 Exploration of logic and declarative programming through:
 
-- Facts, rules, predicates, and queries
+- Facts, rules, predicates, and query examples
 - Logical inference and relational programming
 - Unification and backtracking
 - Arithmetic expressions and recursive predicates
