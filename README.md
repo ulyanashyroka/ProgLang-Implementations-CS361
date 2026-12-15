@@ -39,6 +39,25 @@ Exploration of logic and declarative programming through:
 ### Files
 
 - [Prolog implementations](prolog/slides_shyroka.pl)
+- [Prolog unit tests](prolog/tests_shyroka.pl)
+
+### Testing and Execution
+
+The Prolog implementation includes 25 lecture-based unit tests
+using the SWI-Prolog PlUnit testing framework.
+
+To run the tests from the repository root:
+
+```bash
+cd prolog
+swipl -q -s tests_shyroka.pl -g run_tests -t halt
+```
+
+To execute the tests and save the output:
+
+```bash
+swipl -s tests_shyroka.pl -g run_tests -t halt > prolog_output.txt 2>&1
+```
 
 ## Repository Structure
 
@@ -47,7 +66,8 @@ Exploration of logic and declarative programming through:
     │   ├── sml.sml
     │   └── sml_output.txt
     ├── prolog/
-    │   └── slides_shyroka.pl
+    │   ├── slides_shyroka.pl
+    │   └── tests_shyroka.pl
     └── README.md
 
 ## Development Environment
