@@ -345,7 +345,6 @@ fun label btempty = raise label_has_nil_argument
   | label(bt(value,_,_)) = value;
 
 (* Sample binary trees *)
-
 val Tree1 = bt(3,btempty,btempty);
 
 val Tree2 = bt(5,
@@ -366,8 +365,8 @@ val Tree4 = bt("*",
         bt("+",bt("a",btempty,btempty),
             bt("b",btempty,btempty)),
         bt("3",btempty,btempty)));
+        
 (* Slide 55: Binary tree testing *)
-
 lookup(Tree,6);
 lookup(Tree,1);
 lookup(Tree,8);
